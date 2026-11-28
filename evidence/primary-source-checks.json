@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2609.34659",
+    "retrieved_utc": "2026-11-28T08:49:44.352137+00:00",
+    "status": 200,
+    "html_sha256": "b2c9ee8f3b1681ee4714abb8c877f2a95701c5b30a4a34236ab2d392b1213b60",
+    "checked_fact": "Vasconcelos, Depth-Optimal Quantum Compilation, submitted 28 September2026; Section9 gives circuit-dependent disjoint-block structured Fourier/Forrelation forms. Existence and content confirmed independently by Root and initial Grok review."
+  },
+  {
+    "url": "https://arxiv.org/html/1411.5729",
+    "retrieved_utc": "2026-11-28T08:49:45.225920+00:00",
+    "status": 200,
+    "html_sha256": "27517aacccbcd51be606f6c4780e5d7467f15e5b866c48f72135028958b37f79",
+    "checked_fact": "Theorem26 allows general programmable degree-three phase polynomials and depth-organized layers, rather than the same occupied cubic cover. Theorem25 has one programmable monomial per layer."
+  },
+  {
+    "url": "https://arxiv.org/abs/quant-ph/0408129",
+    "retrieved_utc": "2026-11-28T08:49:45.826080+00:00",
+    "status": 200,
+    "html_sha256": "137c44d8aad051810766fb0f78e9832aa96ccc955897d611585d8fda152c2f78",
+    "checked_fact": "Dawson et al. earlier Hadamard/Toffoli path sums."
+  },
+  {
+    "url": "https://arxiv.org/abs/quant-ph/0505030",
+    "retrieved_utc": "2026-11-28T08:49:46.695883+00:00",
+    "status": 200,
+    "html_sha256": "4a37fcc414d945352068101ae77bf0a1b6df062755fe8bd921863205479f2137",
+    "checked_fact": "Dawson/Nielsen efficient Solovay--Kitaev synthesis of fixed-arity gates."
+  }
+]

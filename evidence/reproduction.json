@@ -1,0 +1,43 @@
+{
+  "paper": "fixed-triple-reduction",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit": 0,
+      "stdout": "192 exact six-wire operator columns agree, including global signs\n7 explicit cubic path sums agree with independent Walsh evolution\n8 integer return-time bounds agree with direct 8 by 8 matrix powers\n5 signed source fixtures and one fully expanded inverse-replacement word agree\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "tectonic.exe",
+        "--only-cached",
+        "manuscript.tex"
+      ],
+      "exit": 0,
+      "stdout": "note: using only cached resource files\nnote: Running TeX ...\nnote: Rerunning TeX because \"manuscript.aux\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `manuscript.pdf` (67.63671875 KiB)\nnote: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)\n",
+      "stderr": "Fontconfig error: Cannot load default config file: No such file: (null)\n"
+    }
+  ],
+  "pdf_byte_identical_rebuild": true,
+  "source_files": {
+    ".gitattributes": "3131783d82f971e1a661deab7c0888410a6cdf225968b5a0989816e70a1878c6",
+    ".gitignore": "b2c0e0e54979e75cc2929ab14d3cd72c06cdd84c0f781455889a54f0fa8ac9c6",
+    ".zenodo.json": "96f5bbcda68e09999ba96cf933cc625e1104e1526e826f1e97757a5cf8c09835",
+    "CITATION.cff": "6686bf920daae74d23e0c979ab50cb77b296f49cd9dcad738d6a103f2f4babc4",
+    "compiler.py": "b880224c89581ec4c529e52ab3a05a920ce4de2d8ddaa2583d2e499d57415bd0",
+    "lean-certification-plan.md": "976963272e4e1aa430dc88ac7767f40f2702d9b88a955fa22cea9a03bbb76df1",
+    "LICENSE": "02ebe535bd31a7e7010e24893e0de8e962a0949e190f8e2c16706116288629cc",
+    "manuscript.pdf": "11d8f626f86eac83878373f514bb38ed39d05d1cd2c4f3cb89d54267516b39d2",
+    "manuscript.tex": "fcf7970bbb0d0aef6212893f9756a6d7d740049e862f0c8d22305799f0bfc2fa",
+    "README.md": "98d275af8dcdd6ab63192637ad71db9e05165206e8b695135254df6a15de8a3e",
+    "review.md": "05b63ee46ec6dadcff6b4aa797b441d8f3b28ac2fe16a96523a757e6e1027668",
+    "verify.py": "95de3c00ba8fef4c4b08f1b0c1bd128dabfcbb06566da40a0bf3c7cc17d45f3a"
+  },
+  "python": "3.14.10",
+  "tectonic": "0.17.0",
+  "SOURCE_DATE_EPOCH": 1795737600
+}

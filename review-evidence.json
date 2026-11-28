@@ -1,0 +1,157 @@
+{
+  "method": "Separate provider-native AI reviews, not human peer review, Lean certification or novelty certification. Runtime model usage keys are native reports; configured AGY label is not independent served-model attestation.",
+  "reviewed_source_snapshot": {
+    "manuscript": "fixed-triple-reduction",
+    "candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
+    "frozen_sha256": {
+      ".gitattributes": "3131783d82f971e1a661deab7c0888410a6cdf225968b5a0989816e70a1878c6",
+      ".gitignore": "b2c0e0e54979e75cc2929ab14d3cd72c06cdd84c0f781455889a54f0fa8ac9c6",
+      ".zenodo.json": "96f5bbcda68e09999ba96cf933cc625e1104e1526e826f1e97757a5cf8c09835",
+      "CITATION.cff": "6686bf920daae74d23e0c979ab50cb77b296f49cd9dcad738d6a103f2f4babc4",
+      "LICENSE": "02ebe535bd31a7e7010e24893e0de8e962a0949e190f8e2c16706116288629cc",
+      "README.md": "98d275af8dcdd6ab63192637ad71db9e05165206e8b695135254df6a15de8a3e",
+      "compiler.py": "b880224c89581ec4c529e52ab3a05a920ce4de2d8ddaa2583d2e499d57415bd0",
+      "lean-certification-plan.md": "976963272e4e1aa430dc88ac7767f40f2702d9b88a955fa22cea9a03bbb76df1",
+      "manuscript.pdf": "11d8f626f86eac83878373f514bb38ed39d05d1cd2c4f3cb89d54267516b39d2",
+      "manuscript.tex": "fcf7970bbb0d0aef6212893f9756a6d7d740049e862f0c8d22305799f0bfc2fa",
+      "review.md": "05b63ee46ec6dadcff6b4aa797b441d8f3b28ac2fe16a96523a757e6e1027668",
+      "verify.py": "95de3c00ba8fef4c4b08f1b0c1bd128dabfcbb06566da40a0bf3c7cc17d45f3a"
+    }
+  },
+  "reports": [
+    {
+      "role": "claude",
+      "round": "round-01",
+      "report": "reviews/claude-round-01.md",
+      "source_candidate_commit": "6005078dcaceb51fb0da21d6f8eecb568642d712",
+      "configured_model": "opus",
+      "native_reported_model_usage_keys": [
+        "claude-opus-5-5"
+      ],
+      "original_report_sha256": "e8d9427615b71ccf78df4598f537ef8e44376976fc70e42dc073a08f7a315591",
+      "public_report_sha256": "ed8071fe8b6ca1bd9f60b1ac43f583023ca93d74516a3861c2c380bb70a20bea",
+      "prompt_sha256": "328a040739c0722dbf869f04b3534542b017e7ff5001292caf153521ba482593",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:20:46.172826+00:00",
+      "end_utc": "2026-11-28T08:26:19.101041+00:00"
+    },
+    {
+      "role": "agy",
+      "round": "round-01",
+      "report": "reviews/agy-round-01.md",
+      "source_candidate_commit": "6005078dcaceb51fb0da21d6f8eecb568642d712",
+      "configured_model": "gemini-4-hydrogen-high",
+      "native_reported_model_usage_keys": [],
+      "original_report_sha256": "c203df06c99c2ee293e5b8be34e4809e0bc93b1fbf5ff04715d5dad03daa3db3",
+      "public_report_sha256": "04f5c4a9b65f06a98016a6919174dd2ead797f53d5cf3d649e9a538fb5d71f61",
+      "prompt_sha256": "8eace4a1c79fb084d2f2445e365ca287a05f5ae5c3b0e30b1a5dcb2243c4e1e6",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:20:46.128580+00:00",
+      "end_utc": "2026-11-28T08:28:38.464453+00:00"
+    },
+    {
+      "role": "grok",
+      "round": "round-01",
+      "report": "reviews/grok-round-01.md",
+      "source_candidate_commit": "6005078dcaceb51fb0da21d6f8eecb568642d712",
+      "configured_model": "grok-4.7",
+      "native_reported_model_usage_keys": [
+        "grok-4.7-build"
+      ],
+      "original_report_sha256": "6260e38a65e1a8a1bd5ca7f1e583870ce1053a17a7312b89d078e3be780b6e7e",
+      "public_report_sha256": "f7bee13822ae6d90f8d59194aa854ab216a6e6ce0b6328e40484611fd04ae9f5",
+      "prompt_sha256": "931e0391078f471c8d612160c6ceeee4d978c8f396d0f9164ba76861c73d02ac",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:20:46.172276+00:00",
+      "end_utc": "2026-11-28T08:40:02.457792+00:00"
+    },
+    {
+      "role": "claude",
+      "round": "round-02",
+      "report": "reviews/claude-round-02.md",
+      "source_candidate_commit": "4f60daa8e8f2ee7350926966b9b2ad8aaeec7a1e",
+      "configured_model": "opus",
+      "native_reported_model_usage_keys": [
+        "claude-opus-5-5"
+      ],
+      "original_report_sha256": "a0ee2a25ce082b3705394722cb0d86c42374fb06efb5bf32e5a8874712ec4f8d",
+      "public_report_sha256": "fbd7d50b9953e6fc5427dce8e67f2fbd980ad8e7af2ff7273f6e9d65d953ca70",
+      "prompt_sha256": "585e42ac5299c12464de394d0809c06771e5f785b46bb592f11f091f8565cf15",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:41:42.392425+00:00",
+      "end_utc": "2026-11-28T08:48:08.689727+00:00"
+    },
+    {
+      "role": "grok",
+      "round": "round-03",
+      "report": "reviews/grok-round-03.md",
+      "source_candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
+      "configured_model": "grok-4.7",
+      "native_reported_model_usage_keys": [
+        "grok-4.7-build"
+      ],
+      "original_report_sha256": "85dab316027987cb86206bdae4e41c16c72596c569a47d34fec67474ff31ce91",
+      "public_report_sha256": "8fb7830998bd836fcbb6769d24ac149d9e72f4e7fa5d1dd975d3dcbff341f731",
+      "prompt_sha256": "e414aadb045501d5470405ae25f72c97199857eb96321380db4326373b65482c",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:48:01.875686+00:00",
+      "end_utc": "2026-11-28T09:05:10.042898+00:00"
+    },
+    {
+      "role": "claude",
+      "round": "round-04",
+      "report": "reviews/claude-round-04.md",
+      "source_candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
+      "configured_model": "opus",
+      "native_reported_model_usage_keys": [
+        "claude-opus-5-5"
+      ],
+      "original_report_sha256": "b475b791e1864bb4aec6a6c6d58bc8fb1b2c3b7b17e3be3b0007d00c392594de",
+      "public_report_sha256": "1116b124196328b1d1a6356b172c440840c40406a00162ba71d4c66238f14c7f",
+      "prompt_sha256": "eb79d6645f261b68a97c373a161d208879530762c999a1ab429bc9017223c1b0",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:56:57.341635+00:00",
+      "end_utc": "2026-11-28T08:58:13.193198+00:00"
+    },
+    {
+      "role": "agy",
+      "round": "round-02",
+      "report": "reviews/agy-round-02.md",
+      "source_candidate_commit": "4f60daa8e8f2ee7350926966b9b2ad8aaeec7a1e",
+      "configured_model": "gemini-4-hydrogen-high",
+      "native_reported_model_usage_keys": [],
+      "original_report_sha256": "9905ddf12afdcf5358443d68b74d8a757729013d0ad1d8640b14dac1352f2a83",
+      "public_report_sha256": "18beb64e9fd7befae88a6df320d754b99bf30b7681a26ea3d060e5e203b4dd55",
+      "prompt_sha256": "426e380cbd9933e33979d36a1d4267e4a3ec4bad4e797b95e162547d7dc4d6ec",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:41:51.611289+00:00",
+      "end_utc": "2026-11-28T08:46:46.945348+00:00"
+    },
+    {
+      "role": "agy",
+      "round": "round-04",
+      "report": "reviews/agy-round-04.md",
+      "source_candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
+      "configured_model": "gemini-4-hydrogen-high",
+      "native_reported_model_usage_keys": [],
+      "original_report_sha256": "ab97cb2601b2374b28689722c2279703ad0b6c49b468c8b909011ed15be0364a",
+      "public_report_sha256": "ca08630f52164c141572d25dbc34181079dfede774f2c9b0d3c9983909fc0c9c",
+      "prompt_sha256": "1f6d8acebd78ce20770a79ecce60781ff5ce8ec9f0246cfad5a65cc19c224a13",
+      "exit_code": 0,
+      "start_utc": "2026-11-28T08:58:38.668594+00:00",
+      "end_utc": "2026-11-28T09:01:32.092292+00:00"
+    }
+  ],
+  "root_commit_binding": "Every reviewed snapshot file matches exact Git blob bytes, not only Windows working-tree hashes.",
+  "scope_of_delta_reviews": "All mathematical sources, checker/compiler, PDF and Lean plan are unchanged from full round-02 reviews. Final wrapper deltas (CFF schema and/or UTF-8 glyph repair) have exact separate round-04 coverage; Grok round-03 covers final snapshot. Added reports and release audit records do not change theorem sources.",
+  "root_build_visual_cff": {
+    "cff_schema": "1.2.0 PASS",
+    "pdf_sha256": "11d8f626f86eac83878373f514bb38ed39d05d1cd2c4f3cb89d54267516b39d2",
+    "tex_sha256": "fcf7970bbb0d0aef6212893f9756a6d7d740049e862f0c8d22305799f0bfc2fa",
+    "pdf_pages": 4,
+    "visual": "All four rendered pages inspected by Root; equations, table, bibliography and margins legible; no clipping observed",
+    "build": "Tectonic0.17.0 --only-cached; SOURCE_DATE_EPOCH1795737600; exit0; benign Fontconfig missing default config message"
+  },
+  "clock": "UTC timestamps on 2026-11-28 correspond to Hawaii UTC-10 on 2026-11-27.",
+  "formal_status": "No Lean source or kernel acceptance; full-manuscript prospective C1 plan only."
+}
