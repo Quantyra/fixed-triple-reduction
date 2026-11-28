@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[hmargin=0.88in,vmargin=0.84in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A fixed disjoint cover by cubic terms for bounded-error quantum circuit decisions},pdfauthor={Daniel Fredriksen}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\cz}{\mathrm{CZ}}
+\newcommand{\ccz}{\mathrm{CCZ}}
+\newcommand{\sw}{\mathrm{SWAP}}
+\newcommand{\cn}{\mathrm{CNOT}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\title{\vspace{-0.32in}A fixed disjoint cover by cubic terms for\\bounded-error quantum circuit decisions}
+\author{Daniel Fredriksen\\{\small Quantyra Inc.}\\
+{\small\href{https://orcid.org/0009-0002-9123-7435}{ORCID 0009-0002-9123-7435}}}
+\date{November 27, 2026}
+\begin{document}
+\maketitle
+\vspace{-0.45\baselineskip}
+\begin{abstract}
+We give a uniform compiler for signed quantum circuit amplitudes using a fixed partition of the wires into triples. Every layer applies a controlled-controlled sign on every triple, followed by a Hadamard on every wire. The only programmable operation is an optional single-qubit or two-qubit diagonal sign before that layer. In the resulting Boolean path sum, every variable occurs in exactly one cubic term, including those in the first and last rows. A polynomial-length forward word approximates the signed output bias of an amplified real circuit to within \(1/16\). The prefactor in the path sum is explicit, and both decisions retain a constant margin. The compiler recovers individual logical gates using ideal inverses, then removes the inverses by an integer recurrence on a single triple.
+\end{abstract}
+
+\section{Circuit and decision problem}
+Let \(N=3b\) be a positive multiple of six. Number the wires from zero and partition them into consecutive triples. Write \(H_N=H^{\otimes N}\), let \(D\) be the product of \(\ccz\) on those triples, and set \(B=H_ND\). A \(\ccz\) multiplies the computational basis state \(\ket{111}\) by \(-1\). A layer has the form \(B E\), with \(E\) the identity, \(Z_i\), or \(\cz_{ij}\) for distinct \(i,j\). The indices \(i,j\) can be anywhere on the register. Products act on column vectors from right to left. Layers in the input are listed in chronological order. Width is given explicitly, for example in unary, and every layer is listed explicitly.
+
+For \(L\ge1\) and \(V=(BE_L)\cdots(BE_1)\), define \(A(V)=\bra{0^N}V\ket{+^N}\), where \(\ket{+^N}=H_N\ket{0^N}\). The promise problem distinguishes \(A(V)\le-1/2\) from \(A(V)\ge1/2\). We designate the negative sign as acceptance.
+\begin{theorem}\label{th:compiler}
+For a real circuit \(U\) on \(n\) wires, built from \(H\), Toffoli and \(X\), with a designated output bit of probability \(p\) of being one on the prescribed computational input, there is a uniform classical polynomial-time construction of \(N\) and \(V\) satisfying
+\[
+  |A(V)-(1-2p)|\le 1/16.
+\]
+One may take \(N\) to be the smallest multiple of six at least \(n+1\). The stated promise problem is complete for \(\mathrm{PromiseBQP}\) under deterministic polynomial-time many-one reductions.
+\end{theorem}
+The real gate model suffices for uniform quantum computation with polynomial overhead~\cite{aharonov}. Prepare any classical input using \(X\) gates and include that preparation in \(U\). If necessary amplify in the source model before running the construction. For a promised source with \(p\le1/6\) or \(p\ge5/6\), the target magnitude is at least \(2/3-1/16=29/48\). In the reverse direction the real part of \(A(V)\) is the expectation in a Hadamard test for the controlled circuit \(VH_N\) on \(\ket{0^N}\). A controlled version of each constant-arity gate has polynomial total cost. The amplitude is real, so a constant number of repetitions decides the promised sign. Restriction to sources deciding total languages gives the same implication for ordinary BQP languages.
+
+\section{Synthesis with a formal inverse}
+Temporarily add \(B^{-1}\) to the alphabet. Both \(E=B^{-1}(BE)\) and \(H_NEH_N=(BE)B^{-1}\) are available exactly because \(E\) commutes with \(D\). Thus we have \(Z\) and \(\cz\) in the computational basis and their conjugates in the \(X\) basis. In particular \(H_N Z_i H_N=X_i\) is available.
+
+\begin{lemma}\label{lem:gates}
+There are exact formal words for \(\cn_{i\to k}\), \(\sw_{ik}\), \(H_i H_k\), and a \(\ccz\) on any three distinct wires. Their lengths are \(O(1)\) for the first three operations and \(O(N)\) for the last.
+\end{lemma}
+\begin{proof}
+Choose a wire \(j\) distinct from \(i,k\). Let \(C\) be the computational-basis \(\cz_{ij}\) and let \(T=H_N\cz_{jk}H_N\). Fix computational bit \(u\) on wire \(i\) and \(X\)-basis bit \(v\) on wire \(k\), with \(v=1\) denoting the negative eigenstate of \(X\). On wire \(j\), the two operators act as \(Z^u\) and \(X^v\). The product \(CTCT\) is \((-1)^{uv}\) on this sector. This is \(\cn_{i\to k}\) in the chosen endpoint bases, including its phase. Three such controlled bit flips give a swap.
+
+On a pair let \(C=\cz\) and \(T=(H\otimes H)C(H\otimes H)\). Expanding the four entries in each Walsh row gives
+\[
+  (CTC)_{x,y}=\tfrac12(-1)^{x_1y_2+x_2y_1}.
+\]
+The extra swap turns this kernel into \(H\otimes H\). This is the paired-Hadamard gadget used in the explicit Forrelation construction~\cite{aa}. Apply it on disjoint pairs to get \(H_N\), and hence \(D=H_N B\).
+
+Let \(S\) be the shear \(x_0\leftarrow x_0+x_3\) over \(\F\), implemented by one controlled bit flip. The phase of \(S^{-1} D S D\) is the difference (over \(\F\)) of the cubic before and after the shear. The sole surviving monomial is \(x_3x_1x_2\). At most three swaps move any ordered triple into these sites, and the inverse permutation restores the register. Only the two copies of \(D\) require \(O(N)\) operations.
+\end{proof}
+
+Replace each Toffoli by two target Hadamards around a \(\ccz\). Write the resulting source as a sequence of involutions. The logical word \(U^\dagger Z_o U\), where \(o\) is the output, has matrix element \(1-2p\) on the all-zero input. Pair every logical single Hadamard in that word with a Hadamard on the reserved wire \(n\). There are twice as many such Hadamards in the full word as in \(U\). Their action on that wire is the identity, independently of the input, because every logical operation acts as the specified tensor product. Begin with an exact \(H_N\) to convert \(\ket{+^N}\) to \(\ket{0^N}\). Lemma~\ref{lem:gates} now gives the ideal word. If \(s\) counts the explicit input-preparation and source gates, its length \(S_0\) is \(O(N(s+1))\).
+
+\section{Removing all formal inverses}
+The norm below is the operator norm. For one triple put \(W=H^{\otimes3}\), \(u=\ket{111}\), \(v=Wu\) and \(J=W(I-2uu^\top)\). The grouping of wires gives \(B=J^{\otimes b}\). On the orthogonal complement of \(\operatorname{span}(u,v)\), \(J\) agrees with the involution \(W\). On the plane, \(Ju=-v\) and \(Jv=u-2\langle u,v\rangle v\), with \(\langle u,v\rangle=-1/\sqrt8\). The determinant on this plane is one and the trace is \(1/\sqrt2\). Its eigenvalues are \(e^{\pm i\theta}\) with \(\cos(2\theta)=-3/4\).
+
+\begin{lemma}\label{lem:inverse}
+For each positive integer \(K\) one can find \(1\le j\le7K\) with \(\|J^{2j}-I\|\le1/K\) in time polynomial in \(K\).
+\end{lemma}
+\begin{proof}
+Partition the circle into \(\lceil2\pi K\rceil\) equal intervals. Among one more than that number of consecutive multiples of \(2\theta\), two lie in the same interval. The difference \(j\) satisfies the requested bound by the chord length, and the even power is the identity on the complementary space. To find it without a trigonometric precision assumption define
+\[
+ a_0=2,\qquad a_1=-3,\qquad a_{j+1}=-3a_j-4a_{j-1}.
+\]
+The cosine addition identity gives \(a_j/2^j=2\cos(2j\theta)\). Test
+\((2\cdot 2^j-a_j)K^2\le 2^j\) in order. The tested entries have \(O(j+\log(K+1))\) bits. This compares the squared chord to \(1/K^2\).
+\end{proof}
+
+With \(M>0\) formal inverses take \(K=16bM\). Replace each \(B^{-1}\) by \(B^{2j-1}\). Tensor telescoping gives \(\|B^{2j}-I\|\le b/K\), hence the same bound on each replacement. Telescoping the full product of unitary gates bounds the error by \(Mb/K=1/16\), including the phase of the signed amplitude. The output has length at most \(S_0+2jM\). Writing every gate and its wire indices explicitly and running the integer search have polynomial bit cost in the original input. For \(M=0\) the formal word is already admissible. This proves Theorem~\ref{th:compiler}.
+
+\section{The forced cubic terms}
+For a row \(x\in\F^N\) define \(C(x)=\sum_{j=0}^{b-1}x_{3j}x_{3j+1}x_{3j+2}\). Let \(e_t(x)\) be the zero, linear or quadratic monomial describing \(E_t\). Expanding the \(L\) layer inputs independently gives
+\[
+\begin{aligned}
+ A(V)&=2^{-N(L+1)/2}\sum_{x^1,\ldots,x^L\in\F^N}(-1)^{P(x)},\\
+ P(x)&=\sum_{t=1}^{L}\bigl(C(x^t)+e_t(x^t)\bigr)
+          +\sum_{t=1}^{L-1} x^t\cdot x^{t+1}.
+\end{aligned}
+\]
+The plus preparation supplies one factor \(2^{-N/2}\) and the \(L\) Walsh kernels supply the rest. The final zero string introduces no linear boundary phase. Each free variable occurs in exactly one cubic term. Its other occurrences come from at most two neighboring time rows and one edit. The classical sign problem uses the displayed prefactor and the constant promise in Theorem~\ref{th:compiler}.
+
+Montanaro's Propositions 1, 7 and 8 give the circuit--cubic correspondence, bounded occurrences for exact counting, and hardness of additive approximation at the circuit normalization~\cite{montanaro}. Aaronson and Ambainis allow global Hadamards and a programmable monomial on at most three bits per layer~\cite{aa}. Here a fixed partition contributes \emph{every} cubic at \emph{every} time, even the boundary rows, and \(E_t\) has degree at most two. The result specifies a restricted representation of the decision problem. Whether every uniform quantum language has a bounded-error polynomial-time classical decider remains open.
+
+\paragraph{Reproducibility and assistance.}
+The accompanying Python compiler emits forward words as runs that can be expanded one layer at a time. Its checker tests the formal gate identities on small registers, directly sums small path polynomials and checks the integer recurrence. The asymptotic bounds use the proofs above. AI systems assisted with the mathematical development, drafting and verification code.
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{aharonov} D. Aharonov. A simple proof that Toffoli and Hadamard are quantum universal. \href{https://arxiv.org/abs/quant-ph/0301040}{arXiv:quant-ph/0301040}, 2003.
+\bibitem{montanaro} A. Montanaro. Quantum circuits and low-degree polynomials over \(\F\). \emph{Journal of Physics A} 50, 084002, 2017. \href{https://arxiv.org/abs/1607.08473}{arXiv:1607.08473}.
+\bibitem{aa} S. Aaronson and A. Ambainis. Forrelation: A problem that optimally separates quantum from classical computing. \emph{SIAM Journal on Computing} 47, 982--1038, 2018. \href{https://arxiv.org/abs/1411.5729}{arXiv:1411.5729}, Theorem 25.
+\end{thebibliography}
+\end{document}
