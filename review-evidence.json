@@ -47,10 +47,10 @@
       "verify.py"
     ]
   },
-  "current_gate": "INCOMPLETE_REQUIRED_FRESH_AGY_REVIEW_ACCOUNT_QUOTA429",
+  "current_gate": "RELEASE_AUTHORIZED_WITH_EXPLICIT_AGY_WAIVER",
   "current_Claude_proof_lens": "GO, round08",
   "current_Grok_scope_lens": "GO, round07",
-  "current_AGY_resource_lens": "INCOMPLETE; failed quota attempts cannot stand in for review",
+  "current_AGY_resource_lens": "WAIVED by Chief Scientist Dan; fresh review INCOMPLETE, no scientific GO verdict",
   "reports": [
     {
       "role": "claude",
@@ -165,5 +165,10 @@
     }
   ],
   "historical_v1_0_0_evidence": "evidence/historical-review-evidence-v1.0.0.json",
-  "method": "Separate actual native provider invocations. No human peer review, Lean certification or novelty certification. Configured AGY labels are not independent served-model attestation. Final mathematical files remain frozen; report/status documents appended after review are audit records, not altered theorem sources."
+  "method": "Separate actual native provider invocations. No human peer review, Lean certification or novelty certification. Configured AGY labels are not independent served-model attestation. Final mathematical files remain frozen; report/status documents appended after review are audit records, not altered theorem sources.",
+  "publication_authority": {
+    "instruction": "Skip AGY, publish the manuscripts",
+    "scope": "These two corrected v1.0.1 manuscripts; completed Claude/Grok GO and passing Root checks retained",
+    "date": "2026-11-28"
+  }
 }
