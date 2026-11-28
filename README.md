@@ -1,6 +1,6 @@
 # A fixed disjoint cover by cubic terms for bounded-error quantum circuit decisions
 
-Daniel Fredriksen, Quantyra Inc. · [Manuscript](manuscript.pdf) · [LaTeX source](manuscript.tex)
+Daniel Fredriksen, Quantyra Inc. Ã‚Â· [Manuscript](manuscript.pdf) Ã‚Â· [LaTeX source](manuscript.tex)
 
 Every layer in the constructed circuit uses the same partition into triples. Each triple supplies a cubic term, and the layer permits one optional sign edit on one or two wires. The signed amplitude differs from the original decision bias by at most 1/16. Every variable in the Boolean path expansion belongs to exactly one cubic, including each boundary variable. The manuscript proves a restricted completeness result for a promise problem. Ordinary BPP versus BQP remains open.
 
@@ -32,6 +32,14 @@ To rebuild the PDF use Tectonic 0.17.0, set the environment variable SOURCE_DATE
 tectonic manuscript.tex
 ~~~
 
-Montanaro gives the general circuit--cubic correspondence, bounded-occurrence exact counting and hardness of additive approximation. Aaronson and Ambainis give explicit polynomial-fold Forrelation hardness using a programmable monomial per layer. The comparison with the fixed, fully occupied partition appears in the manuscript. [Montanaro](https://arxiv.org/abs/1607.08473) · [Aaronson and Ambainis](https://arxiv.org/abs/1411.5729)
+Montanaro gives the general circuit--cubic correspondence, bounded-occurrence exact counting and hardness of additive approximation. Aaronson and Ambainis give explicit polynomial-fold Forrelation hardness using a programmable monomial per layer. The comparison with the fixed, fully occupied partition appears in the manuscript. [Montanaro](https://arxiv.org/abs/1607.08473) Ã‚Â· [Aaronson and Ambainis](https://arxiv.org/abs/1411.5729)
 
 The manuscript and supporting files are available under [CC BY 4.0](LICENSE).
+
+The exact diagnostics test five ideal signed source words and their run counts, plus one fully expanded toy inverse replacement at precision denominator 2. They do not propagate all forward layers of the precision-16 source fixtures: even the single-Toffoli example above emits 7,152,220 layers. The path-sum and operator checks share the diagonal-phase helper; generic phase identities and the global approximation bound have the written proofs in the manuscript. The explicit output bound is O(N^3(s+1)^2). If the optional error_denominator parameter is increased, the bound is polynomial in that denominator's value, not its binary length.
+
+## Scope and review
+
+Ordinary BPP versus BQP remains open. This is an informal preprint with executable finite checks, not Lean certification or human peer review. See [review evidence and dispositions](review.md) and the prospective [full-manuscript Lean assurance plan](lean-certification-plan.md).
+
+Version DOI: https://doi.org/10.5281/zenodo.24623150. Companion: https://doi.org/10.5281/zenodo.24623152.

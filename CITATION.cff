@@ -8,3 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0002-9123-7435"
 version: "1.0.0"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24623150"
+url: "https://github.com/Quantyra/fixed-triple-reduction"
+repository-code: "https://github.com/Quantyra/fixed-triple-reduction"
+date-released: "2026-11-27"
+type: article

@@ -2,7 +2,7 @@
   "title": "A fixed disjoint cover by cubic terms for bounded-error quantum circuit decisions",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "A uniform polynomial-time compiler represents the signed decision bias of an amplified real quantum circuit by a word of global Hadamards, controlled-controlled signs on every fixed triple, and a programmable optional Z or CZ in each layer. The amplitude error is at most 1/16. Every Boolean path variable occurs in exactly one cubic term, including the two boundary rows. An explicit integer recurrence eliminates all formal inverse gates.",
+  "description": "A uniform polynomial-time compiler represents the signed decision bias of an amplified real quantum circuit by a word of global Hadamards, controlled-controlled signs on every fixed triple, and a programmable optional Z or CZ in each layer. The amplitude error is at most 1/16. Every Boolean path variable occurs in exactly one cubic term, including the two boundary rows. An explicit integer recurrence eliminates all formal inverse gates.<p>Ordinary BPP versus BQP remains open. This is an informal mathematical preprint with executable finite checks, not Lean certification or human peer review. Provider-native AI reviews and their dispositions accompany the source archive.</p><p>The target is a PromiseBQP-complete restricted representation, with explicit polynomial output length and global signed-amplitude error at most 1/16. This does not separate or collapse ordinary complexity classes.</p>",
   "creators": [
     {
       "name": "Fredriksen, Daniel",
@@ -34,6 +34,23 @@
       "identifier": "10.48550/arXiv.quant-ph/0301040",
       "scheme": "doi",
       "relation": "references"
+    },
+    {
+      "identifier": "10.48550/arXiv.quant-ph/0408129",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.48550/arXiv.quant-ph/0505030",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://github.com/Quantyra/fixed-triple-reduction/tree/v1.0.0",
+      "scheme": "url",
+      "relation": "isSupplementedBy"
     }
-  ]
+  ],
+  "doi": "10.5281/zenodo.24623150",
+  "publication_date": "2026-11-27"
 }
