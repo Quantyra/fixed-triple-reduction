@@ -13,5 +13,21 @@
   "SOURCE_DATE_EPOCH": 1795737600,
   "exit": 0,
   "stdout": "note: using only cached resource files\nnote: Running TeX ...\nnote: Rerunning TeX because \"manuscript.out\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `manuscript.pdf` (68.18359375 KiB)\nnote: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)\n",
-  "stderr": "Fontconfig error: Cannot load default config file: No such file: (null)\n"
+  "stderr": "Fontconfig error: Cannot load default config file: No such file: (null)\n",
+  "current_tex_sha256": "58c119e79f48a01445bb4bc4ea585ff26f8443c36b34b41b1812cdfcb0782b85",
+  "current_pdf_sha256": "15c92dd810e8d51745dc48ceda4335f0e00209c1d1a10b20b820109126553f29",
+  "current_pdf_pages": 4,
+  "current_visual_inspection": "Root viewed all four current rendered pages after the latest correction, including theorem constants, table where applicable and bibliography; no clipping observed.",
+  "current_isolated_rebuild": {
+    "command": [
+      "tectonic",
+      "--only-cached",
+      "manuscript.tex"
+    ],
+    "SOURCE_DATE_EPOCH": 1795737600,
+    "exit": 0,
+    "stdout": "note: using only cached resource files\nnote: Running TeX ...\nnote: Rerunning TeX because \"manuscript.aux\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `manuscript.pdf` (68.18359375 KiB)\nnote: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)\n",
+    "stderr": "Fontconfig error: Cannot load default config file: No such file: (null)\n",
+    "byte_identical_to_current_pdf": true
+  }
 }
