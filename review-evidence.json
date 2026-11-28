@@ -1,159 +1,169 @@
 {
-  "method": "Separate provider-native AI reviews, not human peer review, Lean certification or novelty certification. Runtime model usage keys are native reports; configured AGY label is not independent served-model attestation.",
-  "reviewed_source_snapshot": {
+  "current_candidate_version": "1.0.1",
+  "reviewed_mathematical_source_snapshot": {
     "manuscript": "fixed-triple-reduction",
-    "candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
+    "candidate_commit": "2d240f91397288eee64999d845f3a973b2093f6b",
     "frozen_sha256": {
       ".gitattributes": "3131783d82f971e1a661deab7c0888410a6cdf225968b5a0989816e70a1878c6",
       ".gitignore": "b2c0e0e54979e75cc2929ab14d3cd72c06cdd84c0f781455889a54f0fa8ac9c6",
-      ".zenodo.json": "96f5bbcda68e09999ba96cf933cc625e1104e1526e826f1e97757a5cf8c09835",
-      "CITATION.cff": "6686bf920daae74d23e0c979ab50cb77b296f49cd9dcad738d6a103f2f4babc4",
+      ".zenodo.json": "2c377b9aa51ccef11d6d7b5cc279c77166b31287b62b8ea05cc0198b39411904",
+      "CITATION.cff": "83fe5bc44e142aa077b1b14436dc161b8132bb1a98af2220ec5866f01d8547a2",
       "LICENSE": "02ebe535bd31a7e7010e24893e0de8e962a0949e190f8e2c16706116288629cc",
-      "README.md": "98d275af8dcdd6ab63192637ad71db9e05165206e8b695135254df6a15de8a3e",
+      "README.md": "874a38cfae97c6ac8762bef8ec026b3d1adfa0a7cd3c852e7a993de2ec1c0e24",
       "compiler.py": "b880224c89581ec4c529e52ab3a05a920ce4de2d8ddaa2583d2e499d57415bd0",
+      "evidence/precision-correction-v1.0.1.json": "913c1f4fb954a0ff8afc1b36767affb390c57654e7ed024d73c480062006f2c3",
+      "evidence/primary-source-checks.json": "ed33a01165d0cb613ec6a394291452938671b44c6eedb7cfe739138068eec7a5",
+      "evidence/reproduction-v1.0.1.json": "ee3ab5abf1b46d74a8e043c7dbec31f2a3a92d13195397fdcc02b0187bb021b7",
+      "evidence/reproduction.json": "0c1e057d19515401708cc6715aef4345555e22439109f0a60aef2c30c2d7e8ec",
       "lean-certification-plan.md": "976963272e4e1aa430dc88ac7767f40f2702d9b88a955fa22cea9a03bbb76df1",
-      "manuscript.pdf": "11d8f626f86eac83878373f514bb38ed39d05d1cd2c4f3cb89d54267516b39d2",
-      "manuscript.tex": "fcf7970bbb0d0aef6212893f9756a6d7d740049e862f0c8d22305799f0bfc2fa",
-      "review.md": "05b63ee46ec6dadcff6b4aa797b441d8f3b28ac2fe16a96523a757e6e1027668",
-      "verify.py": "95de3c00ba8fef4c4b08f1b0c1bd128dabfcbb06566da40a0bf3c7cc17d45f3a"
-    }
+      "manuscript.pdf": "15c92dd810e8d51745dc48ceda4335f0e00209c1d1a10b20b820109126553f29",
+      "manuscript.tex": "58c119e79f48a01445bb4bc4ea585ff26f8443c36b34b41b1812cdfcb0782b85",
+      "review-evidence.json": "e82602660903d2b1a52e93f7096bd01adc38ba98eb3ecccbe96e1dd29a9c404f",
+      "review.md": "6cb1dcb6673dad1cd8ef92405340ec98bf197697bf6f3ece50357bba611a9f07",
+      "reviews/agy-round-01.md": "04f5c4a9b65f06a98016a6919174dd2ead797f53d5cf3d649e9a538fb5d71f61",
+      "reviews/agy-round-02.md": "18beb64e9fd7befae88a6df320d754b99bf30b7681a26ea3d060e5e203b4dd55",
+      "reviews/agy-round-04.md": "ca08630f52164c141572d25dbc34181079dfede774f2c9b0d3c9983909fc0c9c",
+      "reviews/claude-round-01.md": "ed8071fe8b6ca1bd9f60b1ac43f583023ca93d74516a3861c2c380bb70a20bea",
+      "reviews/claude-round-02.md": "fbd7d50b9953e6fc5427dce8e67f2fbd980ad8e7af2ff7273f6e9d65d953ca70",
+      "reviews/claude-round-04.md": "1116b124196328b1d1a6356b172c440840c40406a00162ba71d4c66238f14c7f",
+      "reviews/grok-round-01.md": "f7bee13822ae6d90f8d59194aa854ab216a6e6ce0b6328e40484611fd04ae9f5",
+      "reviews/grok-round-03.md": "8fb7830998bd836fcbb6769d24ac149d9e72f4e7fa5d1dd975d3dcbff341f731",
+      "verify.py": "99934a59d047b1d4a82da4f207bde41fff0075a4441535f073207ef378f1795d"
+    },
+    "current_review_files": [
+      ".gitattributes",
+      ".gitignore",
+      ".zenodo.json",
+      "CITATION.cff",
+      "LICENSE",
+      "README.md",
+      "compiler.py",
+      "evidence/precision-correction-v1.0.1.json",
+      "evidence/primary-source-checks.json",
+      "lean-certification-plan.md",
+      "manuscript.pdf",
+      "manuscript.tex",
+      "review.md",
+      "verify.py"
+    ]
   },
+  "current_gate": "INCOMPLETE_REQUIRED_FRESH_AGY_REVIEW_ACCOUNT_QUOTA429",
+  "current_Claude_proof_lens": "GO, round08",
+  "current_Grok_scope_lens": "GO, round07",
+  "current_AGY_resource_lens": "INCOMPLETE; failed quota attempts cannot stand in for review",
   "reports": [
     {
       "role": "claude",
-      "round": "round-01",
-      "report": "reviews/claude-round-01.md",
-      "source_candidate_commit": "6005078dcaceb51fb0da21d6f8eecb568642d712",
+      "round": "round-05",
+      "report": "reviews/claude-round-05.md",
+      "candidate_commit": "d846a876d6913bac20d5204e450b9b3723fe0fe5",
       "configured_model": "opus",
-      "native_reported_model_usage_keys": [
+      "native_reported_model_keys": [
         "claude-opus-5-5"
       ],
-      "original_report_sha256": "e8d9427615b71ccf78df4598f537ef8e44376976fc70e42dc073a08f7a315591",
-      "public_report_sha256": "ed8071fe8b6ca1bd9f60b1ac43f583023ca93d74516a3861c2c380bb70a20bea",
-      "prompt_sha256": "328a040739c0722dbf869f04b3534542b017e7ff5001292caf153521ba482593",
       "exit_code": 0,
-      "start_utc": "2026-11-28T08:20:46.172826+00:00",
-      "end_utc": "2026-11-28T08:26:19.101041+00:00"
-    },
-    {
-      "role": "agy",
-      "round": "round-01",
-      "report": "reviews/agy-round-01.md",
-      "source_candidate_commit": "6005078dcaceb51fb0da21d6f8eecb568642d712",
-      "configured_model": "gemini-4-hydrogen-high",
-      "native_reported_model_usage_keys": [],
-      "original_report_sha256": "c203df06c99c2ee293e5b8be34e4809e0bc93b1fbf5ff04715d5dad03daa3db3",
-      "public_report_sha256": "04f5c4a9b65f06a98016a6919174dd2ead797f53d5cf3d649e9a538fb5d71f61",
-      "prompt_sha256": "8eace4a1c79fb084d2f2445e365ca287a05f5ae5c3b0e30b1a5dcb2243c4e1e6",
-      "exit_code": 0,
-      "start_utc": "2026-11-28T08:20:46.128580+00:00",
-      "end_utc": "2026-11-28T08:28:38.464453+00:00"
-    },
-    {
-      "role": "grok",
-      "round": "round-01",
-      "report": "reviews/grok-round-01.md",
-      "source_candidate_commit": "6005078dcaceb51fb0da21d6f8eecb568642d712",
-      "configured_model": "grok-4.7",
-      "native_reported_model_usage_keys": [
-        "grok-4.7-build"
-      ],
-      "original_report_sha256": "6260e38a65e1a8a1bd5ca7f1e583870ce1053a17a7312b89d078e3be780b6e7e",
-      "public_report_sha256": "f7bee13822ae6d90f8d59194aa854ab216a6e6ce0b6328e40484611fd04ae9f5",
-      "prompt_sha256": "931e0391078f471c8d612160c6ceeee4d978c8f396d0f9164ba76861c73d02ac",
-      "exit_code": 0,
-      "start_utc": "2026-11-28T08:20:46.172276+00:00",
-      "end_utc": "2026-11-28T08:40:02.457792+00:00"
+      "native_stop_reason": "end_turn",
+      "original_report_sha256": "d93f11bf7a13eaaac33c1bec40da4c09c280275c2de49377a4170052d5300ac0",
+      "public_report_sha256": "588ba1a68d98e2719d96b2d42ba13b32e8ac9ec7869ede71bc4a9a1c81053f4f",
+      "prompt_sha256": "28e093192084b8d6226d2dbfa13055c39b397b16ffb18d9d584fdb9fa14ff93f",
+      "start_utc": "2026-11-28T09:19:53.910881+00:00",
+      "end_utc": "2026-11-28T09:25:40.693676+00:00"
     },
     {
       "role": "claude",
-      "round": "round-02",
-      "report": "reviews/claude-round-02.md",
-      "source_candidate_commit": "4f60daa8e8f2ee7350926966b9b2ad8aaeec7a1e",
+      "round": "round-07",
+      "report": "reviews/claude-round-07.md",
+      "candidate_commit": "ad4131f40c6a616454e133d2b258f8513794b194",
       "configured_model": "opus",
-      "native_reported_model_usage_keys": [
+      "native_reported_model_keys": [
         "claude-opus-5-5"
       ],
-      "original_report_sha256": "a0ee2a25ce082b3705394722cb0d86c42374fb06efb5bf32e5a8874712ec4f8d",
-      "public_report_sha256": "fbd7d50b9953e6fc5427dce8e67f2fbd980ad8e7af2ff7273f6e9d65d953ca70",
-      "prompt_sha256": "585e42ac5299c12464de394d0809c06771e5f785b46bb592f11f091f8565cf15",
       "exit_code": 0,
-      "start_utc": "2026-11-28T08:41:42.392425+00:00",
-      "end_utc": "2026-11-28T08:48:08.689727+00:00"
-    },
-    {
-      "role": "grok",
-      "round": "round-03",
-      "report": "reviews/grok-round-03.md",
-      "source_candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
-      "configured_model": "grok-4.7",
-      "native_reported_model_usage_keys": [
-        "grok-4.7-build"
-      ],
-      "original_report_sha256": "85dab316027987cb86206bdae4e41c16c72596c569a47d34fec67474ff31ce91",
-      "public_report_sha256": "8fb7830998bd836fcbb6769d24ac149d9e72f4e7fa5d1dd975d3dcbff341f731",
-      "prompt_sha256": "e414aadb045501d5470405ae25f72c97199857eb96321380db4326373b65482c",
-      "exit_code": 0,
-      "start_utc": "2026-11-28T08:48:01.875686+00:00",
-      "end_utc": "2026-11-28T09:05:10.042898+00:00"
+      "native_stop_reason": "end_turn",
+      "original_report_sha256": "8de57932460379c735de608562309e3e1655b65768b39be288f09678ca766ba7",
+      "public_report_sha256": "722821cc8579de5fd43ce928c81fdef004e2742ca2c561b46c0b24c49a18675e",
+      "prompt_sha256": "1675de31c98c55494aee7710951f00db1da2f9dee55159c04b1c0188d510d7ff",
+      "start_utc": "2026-11-28T09:32:04.459744+00:00",
+      "end_utc": "2026-11-28T09:33:04.520573+00:00"
     },
     {
       "role": "claude",
-      "round": "round-04",
-      "report": "reviews/claude-round-04.md",
-      "source_candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
+      "round": "round-08",
+      "report": "reviews/claude-round-08.md",
+      "candidate_commit": "2d240f91397288eee64999d845f3a973b2093f6b",
       "configured_model": "opus",
-      "native_reported_model_usage_keys": [
+      "native_reported_model_keys": [
         "claude-opus-5-5"
       ],
-      "original_report_sha256": "b475b791e1864bb4aec6a6c6d58bc8fb1b2c3b7b17e3be3b0007d00c392594de",
-      "public_report_sha256": "1116b124196328b1d1a6356b172c440840c40406a00162ba71d4c66238f14c7f",
-      "prompt_sha256": "eb79d6645f261b68a97c373a161d208879530762c999a1ab429bc9017223c1b0",
       "exit_code": 0,
-      "start_utc": "2026-11-28T08:56:57.341635+00:00",
-      "end_utc": "2026-11-28T08:58:13.193198+00:00"
+      "native_stop_reason": "end_turn",
+      "original_report_sha256": "04115c3bbb1d04b710d4e4dbf492b709c34c437bd18eb6fb6843bb72db0af120",
+      "public_report_sha256": "be5eb54898b0bc41d4f0873a3e80ee8b66c4e9b40dd26c4074481e89e3fb84e5",
+      "prompt_sha256": "2d5e175420b3f11286b47c9a81817c81964ad9f1c2ddcbc25bdb853fec7a0ae6",
+      "start_utc": "2026-11-28T09:37:56.768947+00:00",
+      "end_utc": "2026-11-28T09:38:48.754329+00:00"
     },
     {
-      "role": "agy",
-      "round": "round-02",
-      "report": "reviews/agy-round-02.md",
-      "source_candidate_commit": "4f60daa8e8f2ee7350926966b9b2ad8aaeec7a1e",
-      "configured_model": "gemini-4-hydrogen-high",
-      "native_reported_model_usage_keys": [],
-      "original_report_sha256": "9905ddf12afdcf5358443d68b74d8a757729013d0ad1d8640b14dac1352f2a83",
-      "public_report_sha256": "18beb64e9fd7befae88a6df320d754b99bf30b7681a26ea3d060e5e203b4dd55",
-      "prompt_sha256": "426e380cbd9933e33979d36a1d4267e4a3ec4bad4e797b95e162547d7dc4d6ec",
+      "role": "grok",
+      "round": "round-05",
+      "report": "reviews/grok-round-05.md",
+      "candidate_commit": "d846a876d6913bac20d5204e450b9b3723fe0fe5",
+      "configured_model": "grok-4.7",
+      "native_reported_model_keys": [
+        "grok-4.7-build"
+      ],
       "exit_code": 0,
-      "start_utc": "2026-11-28T08:41:51.611289+00:00",
-      "end_utc": "2026-11-28T08:46:46.945348+00:00"
+      "native_stop_reason": "end_turn",
+      "original_report_sha256": "6d96db744185a0f9d2d7fab3d34b2d128b973d551cc95d26a5b1fc9237b8ccd4",
+      "public_report_sha256": "736201e7beda2fc3343fb10185c31ee28d13e25286d51b636d051ebd95d07bc2",
+      "prompt_sha256": "c3d704f05d1572270b554742edb7bd57facc326dc1128b67e9854d54e29cc4e8",
+      "start_utc": "2026-11-28T09:19:43.982364+00:00",
+      "end_utc": "2026-11-28T09:42:03.732953+00:00"
     },
     {
-      "role": "agy",
-      "round": "round-04",
-      "report": "reviews/agy-round-04.md",
-      "source_candidate_commit": "a5ffb09c3908ba326f7af93f7dc22a36d98bd586",
-      "configured_model": "gemini-4-hydrogen-high",
-      "native_reported_model_usage_keys": [],
-      "original_report_sha256": "ab97cb2601b2374b28689722c2279703ad0b6c49b468c8b909011ed15be0364a",
-      "public_report_sha256": "ca08630f52164c141572d25dbc34181079dfede774f2c9b0d3c9983909fc0c9c",
-      "prompt_sha256": "1f6d8acebd78ce20770a79ecce60781ff5ce8ec9f0246cfad5a65cc19c224a13",
+      "role": "grok",
+      "round": "round-07",
+      "report": "reviews/grok-round-07.md",
+      "candidate_commit": "2d240f91397288eee64999d845f3a973b2093f6b",
+      "configured_model": "grok-4.7",
+      "native_reported_model_keys": [
+        "grok-4.7-build"
+      ],
       "exit_code": 0,
-      "start_utc": "2026-11-28T08:58:38.668594+00:00",
-      "end_utc": "2026-11-28T09:01:32.092292+00:00"
+      "native_stop_reason": "end_turn",
+      "original_report_sha256": "c78b99fbfd652a6aaee7da9e553d40665cd32a757429f02f86b499600aac6d15",
+      "public_report_sha256": "1c1dba1b9d6d2b02fb82e462e639b98424b443db3bee7f13d26627ef7b4a772c",
+      "prompt_sha256": "6e7c7e051cdd0ce7b0061326cd26f8e1f4c8f0737e002565109f4759c718da89",
+      "start_utc": "2026-11-28T09:43:32.576456+00:00",
+      "end_utc": "2026-11-28T09:56:53.528074+00:00"
     }
   ],
-  "root_commit_binding": "Every reviewed snapshot file matches exact Git blob bytes, not only Windows working-tree hashes.",
-  "scope_of_delta_reviews": "All mathematical sources, checker/compiler, PDF and Lean plan are unchanged from full round-02 reviews. Final wrapper deltas (CFF schema and/or UTF-8 glyph repair) have exact separate round-04 coverage; Grok round-03 covers final snapshot. Added reports and release audit records do not change theorem sources.",
-  "root_build_visual_cff": {
-    "cff_schema": "1.2.0 PASS",
-    "pdf_sha256": "11d8f626f86eac83878373f514bb38ed39d05d1cd2c4f3cb89d54267516b39d2",
-    "tex_sha256": "fcf7970bbb0d0aef6212893f9756a6d7d740049e862f0c8d22305799f0bfc2fa",
-    "pdf_pages": 4,
-    "visual": "All four rendered pages inspected by Root; equations, table, bibliography and margins legible; no clipping observed",
-    "build": "Tectonic0.17.0 --only-cached; SOURCE_DATE_EPOCH1795737600; exit0; benign Fontconfig missing default config message"
-  },
-  "clock": "UTC timestamps on 2026-11-28 correspond to Hawaii UTC-10 on 2026-11-27.",
-  "formal_status": "No Lean source or kernel acceptance; full-manuscript prospective C1 plan only.",
-  "historical_version": "1.0.0",
-  "current_revision_coverage": "Historical evidence only; changed v1.0.1 mathematical sources require fresh reviews."
+  "incomplete_native_attempts": [
+    {
+      "role": "agy",
+      "round": "round-05",
+      "candidate_commit": "d846a876d6913bac20d5204e450b9b3723fe0fe5",
+      "configured_model": "gemini-4-hydrogen-high",
+      "exit_code": 3,
+      "native_status": "ERROR",
+      "verdict": "INCOMPLETE",
+      "reason": "Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 118h3m8s.",
+      "raw_stdout_sha256": "5937aa2d1a96c2087bb379d3b83f03f4ee2fd61a95c32036e86083a7a20c7425",
+      "prompt_sha256": "6b296ad73b0a1eec831f0d2cd0e50bb67d83d38fdf075340e3233bd386d942e9"
+    },
+    {
+      "role": "agy",
+      "round": "round-06",
+      "candidate_commit": "d846a876d6913bac20d5204e450b9b3723fe0fe5",
+      "configured_model": "gemini-3.8-flash-high",
+      "exit_code": 3,
+      "native_status": "ERROR",
+      "verdict": "INCOMPLETE",
+      "reason": "Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 117h58m49s.",
+      "raw_stdout_sha256": "16c623fa10a416808c7a01bf24a466dd28c4a699df5cb5bfca00ec4fc5dd6de3",
+      "prompt_sha256": "f2f21cead501ec933982497167df4bc2da2b642f214bfb60422c0e48d2e36687"
+    }
+  ],
+  "historical_v1_0_0_evidence": "evidence/historical-review-evidence-v1.0.0.json",
+  "method": "Separate actual native provider invocations. No human peer review, Lean certification or novelty certification. Configured AGY labels are not independent served-model attestation. Final mathematical files remain frozen; report/status documents appended after review are audit records, not altered theorem sources."
 }
