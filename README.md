@@ -1,6 +1,6 @@
 # A fixed disjoint cover by cubic terms for bounded-error quantum circuit decisions
 
-Daniel Fredriksen, Quantyra Inc. Ã‚Â· [Manuscript](manuscript.pdf) Ã‚Â· [LaTeX source](manuscript.tex)
+Daniel Fredriksen, Quantyra Inc. · [Manuscript](manuscript.pdf) · [LaTeX source](manuscript.tex)
 
 Every layer in the constructed circuit uses the same partition into triples. Each triple supplies a cubic term, and the layer permits one optional sign edit on one or two wires. The signed amplitude differs from the original decision bias by at most 1/16. Every variable in the Boolean path expansion belongs to exactly one cubic, including each boundary variable. The manuscript proves a restricted completeness result for a promise problem. Ordinary BPP versus BQP remains open.
 
@@ -32,7 +32,7 @@ To rebuild the PDF use Tectonic 0.17.0, set the environment variable SOURCE_DATE
 tectonic manuscript.tex
 ~~~
 
-Montanaro gives the general circuit--cubic correspondence, bounded-occurrence exact counting and hardness of additive approximation. Aaronson and Ambainis give explicit polynomial-fold Forrelation hardness using a programmable monomial per layer. The comparison with the fixed, fully occupied partition appears in the manuscript. [Montanaro](https://arxiv.org/abs/1607.08473) Ã‚Â· [Aaronson and Ambainis](https://arxiv.org/abs/1411.5729)
+Montanaro gives the general circuit--cubic correspondence, bounded-occurrence exact counting and hardness of additive approximation. Aaronson and Ambainis give explicit polynomial-fold Forrelation hardness using a programmable monomial per layer. The comparison with the fixed, fully occupied partition appears in the manuscript. [Montanaro](https://arxiv.org/abs/1607.08473) · [Aaronson and Ambainis](https://arxiv.org/abs/1411.5729)
 
 The manuscript and supporting files are available under [CC BY 4.0](LICENSE).
 
