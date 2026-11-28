@@ -39,5 +39,6 @@
   },
   "python": "3.14.10",
   "tectonic": "0.17.0",
-  "SOURCE_DATE_EPOCH": 1795737600
+  "SOURCE_DATE_EPOCH": 1795737600,
+  "historical_version": "1.0.0"
 }

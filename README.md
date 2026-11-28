@@ -32,11 +32,11 @@ To rebuild the PDF use Tectonic 0.17.0, set the environment variable SOURCE_DATE
 tectonic manuscript.tex
 ~~~
 
-Montanaro gives the general circuit--cubic correspondence, bounded-occurrence exact counting and hardness of additive approximation. Aaronson and Ambainis give explicit polynomial-fold Forrelation hardness using a programmable monomial per layer. The comparison with the fixed, fully occupied partition appears in the manuscript. [Montanaro](https://arxiv.org/abs/1607.08473) · [Aaronson and Ambainis](https://arxiv.org/abs/1411.5729)
+Montanaro gives the general circuit-to-cubic correspondence, bounded-occurrence exact counting and hardness of additive approximation. Aaronson and Ambainis give explicit polynomial-fold Forrelation hardness using a programmable monomial per layer. The comparison with the fixed, fully occupied partition appears in the manuscript. [Montanaro](https://arxiv.org/abs/1607.08473) · [Aaronson and Ambainis](https://arxiv.org/abs/1411.5729)
 
 The manuscript and supporting files are available under [CC BY 4.0](LICENSE).
 
-The exact diagnostics test five ideal signed source words and their run counts, plus one fully expanded toy inverse replacement at precision denominator 2. They do not propagate all forward layers of the precision-16 source fixtures: even the single-Toffoli example above emits 7,152,220 layers. The path-sum and operator checks share the diagonal-phase helper; generic phase identities and the global approximation bound have the written proofs in the manuscript. The explicit output bound is O(N^3(s+1)^2). If the optional error_denominator parameter is increased, the bound is polynomial in that denominator's value, not its binary length.
+The exact diagnostics test five ideal signed source words and their run counts, plus one fully expanded toy inverse replacement at precision denominator 2. They do not propagate all forward layers of the precision-16 source fixtures: even the single-Toffoli example above emits 7,152,220 layers. The direct path sum now uses a separate literal Boolean-monomial evaluator, while operator propagation uses the bit-mask evaluator. An additional 1,408 exact phase checks cover identity, every single-wire edit and every two-wire edit at width six. Generic identities and the global approximation bound have the written proofs in the manuscript. The explicit output bound is O(N^3(s+1)^2). If the optional error_denominator parameter is increased, the bound is polynomial in that denominator's value, not its binary length.
 
 ## Scope and review
 

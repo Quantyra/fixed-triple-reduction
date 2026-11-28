@@ -1,0 +1,39 @@
+{
+  "version": "1.0.1",
+  "paper": "fixed-triple-reduction",
+  "python": "3.14.10",
+  "tectonic": "0.17.0",
+  "SOURCE_DATE_EPOCH": 1795737600,
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit": 0,
+      "stdout": "1408 diagonal phase values agree with independent Boolean monomials\n192 exact six-wire operator columns agree, including global signs\n7 explicit cubic path sums agree with independent Walsh evolution\n8 integer return-time bounds agree with direct 8 by 8 matrix powers\n5 signed source fixtures and one fully expanded inverse-replacement word agree\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "tectonic",
+        "--only-cached",
+        "manuscript.tex"
+      ],
+      "exit": 0,
+      "stdout": "note: using only cached resource files\nnote: Running TeX ...\nnote: Rerunning TeX because \"manuscript.out\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `manuscript.pdf` (67.9580078125 KiB)\nnote: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)\n",
+      "stderr": "Fontconfig error: Cannot load default config file: No such file: (null)\n"
+    }
+  ],
+  "isolated_pdf_rebuild_byte_identical": true,
+  "core_sha256": {
+    "CITATION.cff": "83fe5bc44e142aa077b1b14436dc161b8132bb1a98af2220ec5866f01d8547a2",
+    "compiler.py": "b880224c89581ec4c529e52ab3a05a920ce4de2d8ddaa2583d2e499d57415bd0",
+    "manuscript.pdf": "3ecec3158fd65a1f9c42c7d228e9e56e1a3bde57bc48f3311d9c797b7391e342",
+    "manuscript.tex": "b45d95a373a057eea981d91f7a9f0f667e2444992ed934543ffb0e42256ca342",
+    "verify.py": "99934a59d047b1d4a82da4f207bde41fff0075a4441535f073207ef378f1795d"
+  },
+  "cff_schema_1_2": "PASS, including preferred manuscript citation",
+  "visual": "Root inspected all four rendered pages: theorem statements, exponents, table where applicable, bibliography and layout are legible with no clipping."
+}

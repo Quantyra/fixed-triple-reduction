@@ -153,5 +153,7 @@
     "build": "Tectonic0.17.0 --only-cached; SOURCE_DATE_EPOCH1795737600; exit0; benign Fontconfig missing default config message"
   },
   "clock": "UTC timestamps on 2026-11-28 correspond to Hawaii UTC-10 on 2026-11-27.",
-  "formal_status": "No Lean source or kernel acceptance; full-manuscript prospective C1 plan only."
+  "formal_status": "No Lean source or kernel acceptance; full-manuscript prospective C1 plan only.",
+  "historical_version": "1.0.0",
+  "current_revision_coverage": "Historical evidence only; changed v1.0.1 mathematical sources require fresh reviews."
 }

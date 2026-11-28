@@ -11,7 +11,7 @@
     }
   ],
   "license": "CC-BY-4.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [
     "quantum circuit complexity",
     "quantum circuit compilation",
@@ -46,9 +46,14 @@
       "relation": "references"
     },
     {
-      "identifier": "https://github.com/Quantyra/fixed-triple-reduction/tree/v1.0.0",
+      "identifier": "https://github.com/Quantyra/fixed-triple-reduction/tree/v1.0.1",
       "scheme": "url",
       "relation": "isSupplementedBy"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.34659",
+      "scheme": "doi",
+      "relation": "references"
     }
   ],
   "doi": "10.5281/zenodo.24623150",

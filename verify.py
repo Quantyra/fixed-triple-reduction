@@ -29,6 +29,32 @@ def phase_bit(width, x, edit):
     return (fixed + extra) % 2
 
 
+def literal_phase_bit(width, x, edit):
+    """Separate Boolean-monomial evaluator for the direct path sum."""
+    bits = [(x >> i) & 1 for i in range(width)]
+    value = sum(bits[i] * bits[i+1] * bits[i+2] for i in range(0, width, 3))
+    for mask in (edit if isinstance(edit, tuple) else (edit,)):
+        if not mask:
+            continue
+        term = 1
+        for i in range(width):
+            if (mask >> i) & 1:
+                term *= bits[i]
+        value += term
+    return value % 2
+
+
+def check_phase_evaluators():
+    count = 0
+    edits = [0] + [1 << i for i in range(6)]
+    edits += [(1 << i) | (1 << j) for i in range(6) for j in range(i+1, 6)]
+    for edit in edits:
+        for x in range(64):
+            assert phase_bit(6, x, edit) == literal_phase_bit(6, x, edit)
+            count += 1
+    print(f"{count} diagonal phase values agree with independent Boolean monomials")
+
+
 def apply_word(word, numerators, divisor=1):
     """Exact six-wire column action, canceling a common integer at each step."""
     width = len(numerators).bit_length() - 1
@@ -77,7 +103,7 @@ def check_gate_columns():
 
 def literal_path_sum(layers):
     dim = 64
-    signs = [[(-1)**phase_bit(6, x, row) for x in range(dim)] for row in layers]
+    signs = [[(-1)**literal_phase_bit(6, x, row) for x in range(dim)] for row in layers]
     total = 0
     for history in product(range(dim), repeat=len(layers)):
         sign = 1
@@ -172,6 +198,7 @@ def check_echo():
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so all assertions execute.")
+    check_phase_evaluators()
     check_gate_columns()
     check_paths()
     check_recurrence()
